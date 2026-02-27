@@ -1,0 +1,92 @@
+body{
+    background-color: rgb(255, 255, 255);
+    text-align: center;
+    margin: 0;
+    
+}
+
+.botones{
+    font-family: sans-serif;
+    text-align: right;
+    margin-right: 10px;
+    margin-top: -50px;
+    font-weight: 100;
+}
+.botones a{
+    color: black;
+    font-weight: bold;
+    padding: 5px;
+    text-align: left;
+}
+
+button{
+    background-color: rgb(0, 0, 0);
+    color: white;
+    font-family: sans-serif;
+}
+
+.textos{
+    font-family: sans-serif;
+    text-align: left;
+    font-weight: 10;
+    font-size: 75%;
+}
+
+.textos h2{
+    font-family: sans-serif;
+    text-align: left;
+    font-weight: 10;
+    font-size: 100%;
+}
+
+.textos2{
+    font-family: sans-serif;
+    text-align: left;
+    font-weight: 10;
+    font-size: 75%;
+}
+
+.textos2 h2{
+    font-family: sans-serif;
+    text-align: left;
+    font-weight: 10;
+    font-size: 100%;
+}
+
+
+.arriba{
+    text-align: left;
+}
+
+.arriba h1{
+    background-color: rgb(0, 0, 0);
+}
+
+.fotos{
+    text-align: left;
+
+}
+
+.tabla{
+    font-family: sans-serif;
+    width: 100%;
+}
+
+.tabla2{
+    font-family: sans-serif;
+    width: 100%;
+}
+
+.tabla3{
+    font-family: sans-serif;
+    width: 100%;
+}
+
+.tabla4{
+    font-family: sans-serif;
+    width: 100%;
+}
+
+header{
+
+}
